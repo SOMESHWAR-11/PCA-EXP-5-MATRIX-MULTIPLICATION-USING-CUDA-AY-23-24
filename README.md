@@ -3,7 +3,7 @@
 <h3>ENTER YOUR NAME : SOMESHWAR S</h3>
 <h3>ENTER YOUR REGISTER NO : 212224040322</h3>
 <h3>EX. NO 5</h3>
-<h3>DATE: 24-11-26</h3>
+<h3>DATE: 02-12-26</h3>
 <h1> <align=center> MATRIX MULTIPLICATION USING CUDA </h3>
   Implement Matrix Multiplication using GPU.</h3>
 
